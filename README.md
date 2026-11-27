@@ -10,8 +10,13 @@ The things that I want to learn from this course is to be able to make my own we
 that I inherit from this course to likely get a job base on this if posible and if I pass.
 
 ## Commit history
+Output of git log --oneline:
 3c92783 (HEAD -> main, origin/main) Update Screenshot
+
 f6f58f2 Update URL trace diagram
+
 5bb2068 Update assignment
+
 682349a Add URL trace diagram
+
 65d6adc Initial commit: add README

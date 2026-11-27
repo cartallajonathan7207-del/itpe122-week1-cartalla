@@ -12,7 +12,17 @@ that I inherit from this course to likely get a job base on this if posible and 
 ## Commit history
 Output of git log --oneline:
 
-89f11a5 (HEAD -> main, origin/main) Update Screenshot
+a7fe08f (HEAD -> main, origin/main) Update DEVTOOLS.md
+
+8868d98 Update DEVTOOLS.md
+
+5144665 Update DEVTOOLS.md
+
+41415a5 Update DEVTOOLS.md
+
+1643baf Update README.md
+
+89f11a5 Update Screenshot
 
 77271e0 Update Screenshot
 

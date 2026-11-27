@@ -11,7 +11,7 @@ Website inspected: https://www.youtube.com/
 **Why did the changed text disappear after reloading?**  
 The change disappeared because I only edited the website temporarily using DevTools. It did not change the original website's source code, so reloading restored the original content.
 
-Screenshot: ![B1 ELEMENTS](Elements.png)
+ ![B1 Elements](images/b1%20elements.png)
 
 ## B2. Styles panel
 

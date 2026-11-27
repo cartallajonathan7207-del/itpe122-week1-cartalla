@@ -11,6 +11,7 @@ that I inherit from this course to likely get a job base on this if posible and 
 
 ## Commit history
 Output of git log --oneline:
+
 3c92783 (HEAD -> main, origin/main) Update Screenshot
 
 f6f58f2 Update URL trace diagram
